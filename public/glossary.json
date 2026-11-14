@@ -116,12 +116,12 @@
     },
     {
         "name": "Cleave",
-        "description": "If you hit a creature with a melee attack, you can make a second attack against a creature within 5 feet of the first that is also within reach. On a hit, it takes the weapon's damage.",
+        "description": "Once per turn, after hitting a creature with a melee attack using this weapon, you can make a melee attack with it against a second creature within 5 feet of the first and within your reach. On a hit, the second target takes weapon damage without your ability modifier unless it is negative.",
         "category": "Weapon Mastery"
     },
     {
         "name": "Graze",
-        "description": "If your attack misses, you can deal damage equal to the ability modifier used to make the attack roll.",
+        "description": "When you miss with an attack using this weapon, you can deal damage equal to the ability modifier used for the attack. This damage has the weapon’s damage type and can be increased only by increasing that ability modifier.",
         "category": "Weapon Mastery"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
         "name": "Slow",
-        "description": "If you hit a creature and deal damage, you can reduce its Speed by 10 feet until the start of your next turn.",
+        "description": "If you hit a creature and deal damage, its Speed is reduced by 10 feet until the start of your next turn. Multiple Slow hits do not reduce its Speed by more than 10 feet.",
         "category": "Weapon Mastery"
     },
     {
@@ -206,7 +206,7 @@
     },
     {
         "name": "Charmed",
-        "description": "You can't attack the charmer. The charmer has Advantage on social ability checks against you.",
+        "description": "You cannot attack the charmer or target them with damaging abilities or magical effects. The charmer has Advantage on ability checks to interact with you socially.",
         "category": "Condition"
     },
     {
@@ -216,7 +216,7 @@
     },
     {
         "name": "Exhaustion",
-        "description": "This condition is cumulative (up to 6 levels). Each level reduces D20 tests by 2 and Speed by 5 feet. Level 6 is death.",
+        "description": "Exhaustion has levels. For each level, subtract 2 from D20 Tests and 5 feet from Speed. At level 6, you die. A Long Rest removes one level; the condition ends at level 0.",
         "category": "Condition"
     },
     {
@@ -226,12 +226,12 @@
     },
     {
         "name": "Grappled",
-        "description": "Speed is 0. Disadvantage on attacks against targets other than the grappler.",
+        "description": "Your Speed is 0 and cannot increase. You have Disadvantage on attacks against targets other than the grappler. The grappler can move you, subject to the rules for moving a grappled creature.",
         "category": "Condition"
     },
     {
         "name": "Incapacitated",
-        "description": "You can't take actions, bonus actions, or reactions. Concentration is broken and you can't speak.",
+        "description": "You cannot take actions, Bonus Actions, or Reactions, and your Concentration ends. You cannot speak. If you are Incapacitated when you roll Initiative, you have Disadvantage on the roll.",
         "category": "Condition"
     },
     {
@@ -241,12 +241,12 @@
     },
     {
         "name": "Paralyzed",
-        "description": "Incapacitated. Speed 0. Auto-fail STR and DEX saves. Attacks against you have Advantage and are auto-crits within 5 feet.",
+        "description": "You are Incapacitated and your Speed is 0. You automatically fail Strength and Dexterity saving throws. Attack rolls against you have Advantage, and an attack that hits from within 5 feet is a Critical Hit.",
         "category": "Condition"
     },
     {
         "name": "Petrified",
-        "description": "Transformed into stone. Incapacitated. Speed 0. Resistance to all damage and immune to Poison.",
+        "description": "You and your nonmagical worn and carried objects turn into a solid substance; you are Incapacitated, your Speed is 0, attacks against you have Advantage, and you automatically fail Strength and Dexterity saves. You have Resistance to all damage and Immunity to the Poisoned condition.",
         "category": "Condition"
     },
     {
@@ -256,7 +256,7 @@
     },
     {
         "name": "Prone",
-        "description": "Movement is restricted to crawling. Disadvantage on your attacks. Attacks against you have Advantage if within 5 feet.",
+        "description": "Your only movement options are crawling or spending half your Speed (rounded down) to stand, if your Speed is greater than 0. Your attack rolls have Disadvantage. Attack rolls against you have Advantage within 5 feet and Disadvantage from farther away.",
         "category": "Condition"
     },
     {
@@ -271,7 +271,102 @@
     },
     {
         "name": "Unconscious",
-        "description": "Incapacitated and Prone. Speed 0. Auto-fail STR and DEX saves. Attacks against you have Advantage and are auto-crits within 5 feet.",
+        "description": "You are Incapacitated and Prone, drop what you are holding, and have Speed 0. Attacks against you have Advantage; you automatically fail Strength and Dexterity saves. An attack that hits you from within 5 feet is a Critical Hit. You remain Prone when this condition ends.",
         "category": "Condition"
+    },
+    {
+        "name": "Action",
+        "description": "On your turn, you can usually take one action, such as Attack, Dash, or Magic. A spell or other rule may tell you to use an action.",
+        "category": "Combat"
+    },
+    {
+        "name": "Bonus Action",
+        "description": "You can take one Bonus Action on your turn only when a rule gives you one. You cannot take more than one per turn.",
+        "category": "Combat"
+    },
+    {
+        "name": "Reaction",
+        "description": "A Reaction is an immediate response to a trigger. You can take one per round and regain it at the start of your next turn.",
+        "category": "Combat"
+    },
+    {
+        "name": "Opportunity Attack",
+        "description": "When a creature you can see leaves your reach using its own action, Bonus Action, Reaction, or movement, you can use your Reaction to make one melee attack against it. Forced movement and teleportation normally do not trigger it.",
+        "category": "Combat"
+    },
+    {
+        "name": "Saving Throw",
+        "description": "A saving throw represents an attempt to resist or avoid a threat. Roll a d20, add the relevant ability modifier and any applicable Proficiency Bonus, and compare the result with the effect’s DC.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Ability Check",
+        "description": "An ability check tests an ability against a difficulty set by the DM. Roll a d20 and add the relevant ability modifier and any applicable Proficiency Bonus.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Attack Roll",
+        "description": "Roll a d20 and add the relevant modifiers. The attack hits if the total equals or exceeds the target’s Armor Class, unless a rule says otherwise.",
+        "category": "Combat"
+    },
+    {
+        "name": "Spell Attack",
+        "description": "A spell attack uses an attack roll to determine whether a spell hits. Add your spell attack modifier, generally your spellcasting ability modifier plus your Proficiency Bonus.",
+        "category": "Spellcasting"
+    },
+    {
+        "name": "Advantage",
+        "description": "Roll two d20s and use the higher result. Multiple sources of Advantage do not add more dice; Advantage and Disadvantage cancel each other.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Disadvantage",
+        "description": "Roll two d20s and use the lower result. Multiple sources of Disadvantage do not add more dice; Advantage and Disadvantage cancel each other.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Resistance",
+        "description": "Damage of a type to which you have Resistance is halved, rounding down. Multiple instances of Resistance to the same damage do not stack.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Vulnerability",
+        "description": "Damage of a type to which you have Vulnerability is doubled. Multiple instances of Vulnerability to the same damage do not stack.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Immunity",
+        "description": "If you have Immunity to a damage type, you take no damage of that type. Immunity to a condition prevents you from having that condition.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Concentration",
+        "description": "Some spells require Concentration. It ends if you cast another Concentration spell, have the Incapacitated condition, or die. When you take damage, make a Constitution saving throw to maintain it: DC 10 or half the damage taken, whichever is higher.",
+        "category": "Spellcasting"
+    },
+    {
+        "name": "Hit Points",
+        "description": "Hit Points represent a creature’s durability. Damage reduces them; healing restores them up to the creature’s Hit Point maximum.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Temporary Hit Points",
+        "description": "Temporary Hit Points absorb damage before your regular Hit Points. They are not healing and do not stack: when you gain more, choose which amount to keep.",
+        "category": "Core Rule"
+    },
+    {
+        "name": "Armor Class",
+        "description": "Armor Class (AC) is the number an attack roll must meet or exceed to hit you.",
+        "category": "Combat"
+    },
+    {
+        "name": "Difficult Terrain",
+        "description": "Moving through Difficult Terrain costs one extra foot of movement for every foot moved.",
+        "category": "Movement"
+    },
+    {
+        "name": "Spell Slot",
+        "description": "A spell slot is a resource used to cast a spell of that slot’s level or lower. Expending a slot uses it until a rule restores it, usually after a Long Rest. Cantrips do not use spell slots.",
+        "category": "Spellcasting"
     }
 ]

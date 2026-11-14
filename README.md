@@ -8,7 +8,7 @@
 
 * 📚 **Interactive Spell Library**: Search and filter hundreds of 5e spells instantly by level, action type, concentration requirements, and **Character Class**.
 * 🎭 **Multiple Character Profiles**: Create, manage, and switch between different characters, each with their own personal spellbook, active spell slots, and character level saved persistently.
-* ✨ **Smart Glossary**: Spell descriptions automatically identify, highlight, and define D&D terminology inline with hover tooltips and interactive drawers for mobile.
+* ✨ **Smart Glossary**: Spell descriptions automatically identify, highlight, and explain D&D terminology in clickable pop-ups, with links to the official 2024 rules.
 * ⚔️ **Session Mode & Spell Tracker**: Star your prepared spells for the day and manage your expended spell slots with an interactive, level-scaling tracker (Levels 1-20 full-caster progression).
 * 📝 **Homebrew Ready**: Manually scribe custom spells or homebrew items into your grimoire using the intuitive Add form.
 * 💾 **Offline First**: Built to work at the table. All data, custom spells, and active slots are saved strictly to your device's `localStorage` using Zustand persistence. No account required.
