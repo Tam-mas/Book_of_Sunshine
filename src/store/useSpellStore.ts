@@ -76,6 +76,8 @@ export interface Profile {
   spellSlots: Record<number, boolean[]>;
   characterLevel: number;
   selectedClass: string;
+  characterClass?: string;
+  ruleset?: '2014' | '2024';
 }
 
 interface SpellStore {
@@ -91,6 +93,8 @@ interface SpellStore {
 
   // Active Profile Actions
   setSelectedClass: (cls: string) => void;
+  setCharacterClass: (cls: string) => void;
+  setRuleset: (ruleset: '2014' | '2024') => void;
   toggleStar: (spellId: string) => void;
   addCustomSpell: (spell: Spell) => void;
   removeCustomSpell: (spellId: string) => void;
@@ -125,7 +129,9 @@ const createEmptyProfile = (id: string, name: string): Profile => ({
   customSpells: [],
   spellSlots: initialSpellSlots,
   characterLevel: 20,
-  selectedClass: 'All Classes'
+  selectedClass: 'All Classes',
+  characterClass: '',
+  ruleset: '2014'
 });
 
 export const useSpellStore = create<SpellStore>()(
@@ -134,6 +140,17 @@ export const useSpellStore = create<SpellStore>()(
       profiles: {},
       activeProfileId: '',
       showGlossary: true,
+
+      setCharacterClass: (cls) => set((state) => {
+        const profile = state.profiles[state.activeProfileId];
+        if (!profile) return state;
+        return { profiles: { ...state.profiles, [state.activeProfileId]: { ...profile, characterClass: cls } } };
+      }),
+      setRuleset: (ruleset) => set((state) => {
+        const profile = state.profiles[state.activeProfileId];
+        if (!profile) return state;
+        return { profiles: { ...state.profiles, [state.activeProfileId]: { ...profile, ruleset } } };
+      }),
 
       setSelectedClass: (cls) =>
         set((state) => {
@@ -246,7 +263,7 @@ export const useSpellStore = create<SpellStore>()(
           if (!profile) return state;
 
           const newSlots = { ...profile.spellSlots };
-          newSlots[level] = [...newSlots[level]];
+          newSlots[level] = [...(newSlots[level] || [])];
           newSlots[level][index] = !newSlots[level][index];
 
           return {

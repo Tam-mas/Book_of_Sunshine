@@ -2,29 +2,7 @@
 
 import { useSpellStore } from '@/store/useSpellStore';
 import { RotateCcw } from 'lucide-react';
-
-const FULL_CASTER_SLOTS: Record<number, number[]> = {
-    1: [2, 0, 0, 0, 0, 0, 0, 0, 0],
-    2: [3, 0, 0, 0, 0, 0, 0, 0, 0],
-    3: [4, 2, 0, 0, 0, 0, 0, 0, 0],
-    4: [4, 3, 0, 0, 0, 0, 0, 0, 0],
-    5: [4, 3, 2, 0, 0, 0, 0, 0, 0],
-    6: [4, 3, 3, 0, 0, 0, 0, 0, 0],
-    7: [4, 3, 3, 1, 0, 0, 0, 0, 0],
-    8: [4, 3, 3, 2, 0, 0, 0, 0, 0],
-    9: [4, 3, 3, 3, 1, 0, 0, 0, 0],
-    10: [4, 3, 3, 3, 2, 0, 0, 0, 0],
-    11: [4, 3, 3, 3, 2, 1, 0, 0, 0],
-    12: [4, 3, 3, 3, 2, 1, 0, 0, 0],
-    13: [4, 3, 3, 3, 2, 1, 1, 0, 0],
-    14: [4, 3, 3, 3, 2, 1, 1, 0, 0],
-    15: [4, 3, 3, 3, 2, 1, 1, 1, 0],
-    16: [4, 3, 3, 3, 2, 1, 1, 1, 0],
-    17: [4, 3, 3, 3, 2, 1, 1, 1, 1],
-    18: [4, 3, 3, 3, 3, 1, 1, 1, 1],
-    19: [4, 3, 3, 3, 3, 2, 1, 1, 1],
-    20: [4, 3, 3, 3, 3, 2, 2, 1, 1]
-};
+import { FULL_CASTER_SLOTS, getSlotsForClass } from '@/data/classProgression';
 
 export default function SpellSlotTracker() {
     const { profiles, activeProfileId, toggleSpellSlot, resetSpellSlots, setCharacterLevel } = useSpellStore();
@@ -35,6 +13,9 @@ export default function SpellSlotTracker() {
     if (!activeProfile || !activeProfile.spellSlots) return null;
 
     const { spellSlots, characterLevel } = activeProfile;
+    const className = activeProfile.characterClass || '';
+    const ruleset = activeProfile.ruleset || '2014';
+    const maxSlots = className ? getSlotsForClass(className, characterLevel || 20, ruleset) : FULL_CASTER_SLOTS[(characterLevel || 20) - 1];
 
     return (
         <div className="bg-neutral-800/80 p-5 rounded-xl border border-neutral-700/50 shadow-lg mb-8">
@@ -56,22 +37,23 @@ export default function SpellSlotTracker() {
                     className="flex justify-center items-center gap-2 text-sm text-neutral-400 hover:text-amber-400 transition-colors bg-neutral-900/50 px-3 py-1.5 rounded-lg"
                 >
                     <RotateCcw className="w-4 h-4" />
-                    <span>Long Rest</span>
+                    <span>{className === 'Warlock' ? 'Short or Long Rest' : 'Long Rest'}</span>
                 </button>
             </div>
 
+            {!className && <p className="mb-3 text-sm text-neutral-400">Showing the original full-caster slots. Choose a character class in the Level Up Guide for class-specific slots. Your saved slots are kept.</p>}
+            {className && !maxSlots.some(Boolean) && <p className="mb-3 text-sm text-neutral-400">This class has no spell slots at this level.</p>}
             <div className="grid grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-4">
-                {Object.entries(spellSlots).map(([levelStr, slots]) => {
-                    const numLevel = parseInt(levelStr);
-                    const currentLevel = characterLevel || 20;
-                    const maxSlotsForLevel = FULL_CASTER_SLOTS[currentLevel]?.[numLevel - 1] || 0;
+                {Array.from({ length: 9 }, (_, i) => i + 1).map((numLevel) => {
+                    const slots = spellSlots[numLevel] || [];
+                    const maxSlotsForLevel = maxSlots[numLevel - 1] || 0;
 
                     if (maxSlotsForLevel === 0) return null;
 
-                    const displaySlots = slots.slice(0, maxSlotsForLevel);
+                    const displaySlots = Array.from({ length: maxSlotsForLevel }, (_, index) => slots[index] ?? false);
 
                     return (
-                        <div key={levelStr} className="flex items-center justify-between border-b border-neutral-700/50 pb-2 last:border-0 lg:border-none lg:pb-0">
+                        <div key={numLevel} className="flex items-center justify-between border-b border-neutral-700/50 pb-2 last:border-0 lg:border-none lg:pb-0">
                             <span className="text-neutral-300 font-medium text-sm whitespace-nowrap pr-2">Level {numLevel}</span>
                             <div className="flex gap-2">
                                 {displaySlots.map((isUsed, index) => (

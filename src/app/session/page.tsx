@@ -3,6 +3,7 @@
 import { useMemo, useEffect, useState } from 'react';
 import SpellCard from '@/components/spells/SpellCard';
 import SpellSlotTracker from '@/components/session/SpellSlotTracker';
+import LevelUpGuide from '@/components/session/LevelUpGuide';
 import { useSpellStore, Spell, normalizeSpell } from '@/store/useSpellStore';
 import spellsDataRaw from 'public/spells.json';
 import Link from 'next/link';
@@ -36,6 +37,7 @@ export default function SessionPage() {
                 <p className="text-neutral-400 mt-1">Your Prepared Spellbook</p>
             </div>
 
+            <LevelUpGuide />
             <SpellSlotTracker />
 
             <h2 className="text-xl font-bold text-neutral-200 border-b border-neutral-800 pb-2 mb-4 font-serif">Prepared Spells</h2>

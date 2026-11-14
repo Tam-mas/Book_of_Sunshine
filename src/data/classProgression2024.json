@@ -1,0 +1,1081 @@
+{
+  "Bard": [
+    {
+      "features": [
+        "Bardic Inspiration",
+        "Spellcasting"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 4
+    },
+    {
+      "features": [
+        "Expertise",
+        "Jack of All Trades"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 5
+    },
+    {
+      "features": [
+        "Bard Subclass"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Font of Inspiration"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 10
+    },
+    {
+      "features": [
+        "Countercharm"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 12
+    },
+    {
+      "features": [
+        "Expertise"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Magical Secrets"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 15
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 16
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 16
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 17
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 17
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 18
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 18
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 19
+    },
+    {
+      "features": [
+        "Superior Inspiration"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 20
+    },
+    {
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 21
+    },
+    {
+      "features": [
+        "Words of Creation"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 22
+    }
+  ],
+  "Cleric": [
+    {
+      "features": [
+        "Spellcasting",
+        "Divine Order"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 4
+    },
+    {
+      "features": [
+        "Channel Divinity"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 5
+    },
+    {
+      "features": [
+        "Cleric Subclass"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Sear Undead"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 10
+    },
+    {
+      "features": [
+        "Blessed Strikes"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 12
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Divine Intervention"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 15
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 16
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 16
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 17
+    },
+    {
+      "features": [
+        "Improved Blessed Strikes"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 17
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 18
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 18
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 19
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 20
+    },
+    {
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 21
+    },
+    {
+      "features": [
+        "Greater Divine Intervention"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 22
+    }
+  ],
+  "Druid": [
+    {
+      "features": [
+        "Spellcasting",
+        "Druidic",
+        "Primal Order"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 4
+    },
+    {
+      "features": [
+        "Wild Shape",
+        "Wild Companion"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 5
+    },
+    {
+      "features": [
+        "Druid Subclass"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Wild Resurgence"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 10
+    },
+    {
+      "features": [
+        "Elemental Fury"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 12
+    },
+    {
+      "features": [],
+      "cantripsKnown": 3,
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 15
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 16
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 16
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 17
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 17
+    },
+    {
+      "features": [
+        "Improved Elemental Fury"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 18
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 18
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 19
+    },
+    {
+      "features": [
+        "Beast Spells"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 20
+    },
+    {
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 21
+    },
+    {
+      "features": [
+        "Archdruid"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 22
+    }
+  ],
+  "Paladin": [
+    {
+      "features": [
+        "Lay On Hands",
+        "Spellcasting",
+        "Weapon Mastery"
+      ],
+      "preparedSpells": 2
+    },
+    {
+      "features": [
+        "Fighting Style",
+        "Paladin’s Smite"
+      ],
+      "preparedSpells": 3
+    },
+    {
+      "features": [
+        "Channel Divinity",
+        "Paladin Subclass"
+      ],
+      "preparedSpells": 4
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 5
+    },
+    {
+      "features": [
+        "Extra Attack",
+        "Faithful Steed"
+      ],
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Aura of Protection"
+      ],
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Abjure Foes"
+      ],
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Aura of Courage"
+      ],
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Radiant Strikes"
+      ],
+      "preparedSpells": 10
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 10
+    },
+    {
+      "features": [],
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Restoring Touch"
+      ],
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "preparedSpells": 12
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 12
+    },
+    {
+      "features": [],
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Aura Expansion"
+      ],
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Epic Boon"
+      ],
+      "preparedSpells": 15
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "preparedSpells": 15
+    }
+  ],
+  "Ranger": [
+    {
+      "features": [
+        "Spellcasting",
+        "Favored Enemy",
+        "Weapon Mastery"
+      ],
+      "preparedSpells": 2
+    },
+    {
+      "features": [
+        "Deft Explorer",
+        "Fighting Style"
+      ],
+      "preparedSpells": 3
+    },
+    {
+      "features": [
+        "Ranger Subclass"
+      ],
+      "preparedSpells": 4
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 5
+    },
+    {
+      "features": [
+        "Extra Attack"
+      ],
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Roving"
+      ],
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Expertise"
+      ],
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Tireless"
+      ],
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "preparedSpells": 10
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 10
+    },
+    {
+      "features": [
+        "Relentless Hunter"
+      ],
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Nature’s Veil"
+      ],
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "preparedSpells": 12
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "preparedSpells": 12
+    },
+    {
+      "features": [
+        "Precise Hunter"
+      ],
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Feral Senses"
+      ],
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Epic Boon"
+      ],
+      "preparedSpells": 15
+    },
+    {
+      "features": [
+        "Foe Slayer"
+      ],
+      "preparedSpells": 15
+    }
+  ],
+  "Sorcerer": [
+    {
+      "features": [
+        "Spellcasting",
+        "Innate Sorcery"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 2
+    },
+    {
+      "features": [
+        "Font of Magic",
+        "Metamagic"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 4
+    },
+    {
+      "features": [
+        "Sorcerer Subclass"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Sorcerous Restoration"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 10
+    },
+    {
+      "features": [
+        "Sorcery Incarnate"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 12
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Metamagic"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 15
+    },
+    {
+      "features": [],
+      "cantripsKnown": 6,
+      "preparedSpells": 16
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 16
+    },
+    {
+      "features": [],
+      "cantripsKnown": 6,
+      "preparedSpells": 17
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 17
+    },
+    {
+      "features": [],
+      "cantripsKnown": 6,
+      "preparedSpells": 18
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 18
+    },
+    {
+      "features": [
+        "Metamagic"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 19
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 20
+    },
+    {
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 21
+    },
+    {
+      "features": [
+        "Arcane Apotheosis"
+      ],
+      "cantripsKnown": 6,
+      "preparedSpells": 22
+    }
+  ],
+  "Warlock": [
+    {
+      "features": [
+        "Eldritch Invocations",
+        "Pact Magic"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 2,
+      "invocationsKnown": 1
+    },
+    {
+      "features": [
+        "Magical Cunning"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 3,
+      "invocationsKnown": 3
+    },
+    {
+      "features": [
+        "Warlock Subclass"
+      ],
+      "cantripsKnown": 2,
+      "preparedSpells": 4,
+      "invocationsKnown": 3
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 5,
+      "invocationsKnown": 3
+    },
+    {
+      "features": [],
+      "cantripsKnown": 3,
+      "preparedSpells": 6,
+      "invocationsKnown": 5
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 7,
+      "invocationsKnown": 5
+    },
+    {
+      "features": [],
+      "cantripsKnown": 3,
+      "preparedSpells": 8,
+      "invocationsKnown": 6
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 9,
+      "invocationsKnown": 6
+    },
+    {
+      "features": [
+        "Contact Patron"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 10,
+      "invocationsKnown": 7
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 10,
+      "invocationsKnown": 7
+    },
+    {
+      "features": [
+        "Mystic Arcanum (level 6 spell)"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 11,
+      "invocationsKnown": 7
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 11,
+      "invocationsKnown": 8
+    },
+    {
+      "features": [
+        "Mystic Arcanum (level 7 spell)"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 12,
+      "invocationsKnown": 8
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 12,
+      "invocationsKnown": 8
+    },
+    {
+      "features": [
+        "Mystic Arcanum (level 8 spell)"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 13,
+      "invocationsKnown": 9
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 13,
+      "invocationsKnown": 9
+    },
+    {
+      "features": [
+        "Mystic Arcanum (level 9 spell)"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 14,
+      "invocationsKnown": 9
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 14,
+      "invocationsKnown": 10
+    },
+    {
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 15,
+      "invocationsKnown": 10
+    },
+    {
+      "features": [
+        "Eldritch Master"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 15,
+      "invocationsKnown": 10
+    }
+  ],
+  "Wizard": [
+    {
+      "features": [
+        "Spellcasting",
+        "Ritual Adept",
+        "Arcane Recovery"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 4
+    },
+    {
+      "features": [
+        "Scholar"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 5
+    },
+    {
+      "features": [
+        "Wizard Subclass"
+      ],
+      "cantripsKnown": 3,
+      "preparedSpells": 6
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 7
+    },
+    {
+      "features": [
+        "Memorize Spell"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 9
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 10
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 11
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 4,
+      "preparedSpells": 12
+    },
+    {
+      "features": [],
+      "cantripsKnown": 4,
+      "preparedSpells": 14
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 15
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 16
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 16
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 17
+    },
+    {
+      "features": [
+        "Subclass feature"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 18
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 19
+    },
+    {
+      "features": [
+        "Ability Score Improvement"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 21
+    },
+    {
+      "features": [],
+      "cantripsKnown": 5,
+      "preparedSpells": 22
+    },
+    {
+      "features": [
+        "Spell Mastery"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 23
+    },
+    {
+      "features": [
+        "Epic Boon"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 24
+    },
+    {
+      "features": [
+        "Signature Spells"
+      ],
+      "cantripsKnown": 5,
+      "preparedSpells": 25
+    }
+  ]
+}
