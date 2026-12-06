@@ -8,6 +8,7 @@ import { useSpellStore, Spell, normalizeSpell } from '@/store/useSpellStore';
 import spellsDataRaw from 'public/spells.json';
 import Link from 'next/link';
 import { BookOpen } from 'lucide-react';
+import { spellForEdition } from '@/data/editionSpells';
 
 export default function SessionPage() {
     const { profiles, activeProfileId, _migrateLegacyData } = useSpellStore();
@@ -23,7 +24,7 @@ export default function SessionPage() {
         const profile = profiles[activeProfileId];
         if (!profile) return [];
 
-        const baseSpells = (spellsDataRaw as any).allSpells.map(normalizeSpell);
+        const baseSpells = (spellsDataRaw as any).allSpells.map(normalizeSpell).map((spell: Spell) => spellForEdition(spell, profile.ruleset || '2014'));
         const allSpells = [...baseSpells, ...profile.customSpells];
         return allSpells.filter(spell => profile.starredSpells.includes(spell.id));
     }, [profiles, activeProfileId, isClient]);

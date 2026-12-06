@@ -2,13 +2,13 @@
 
 import { useState } from 'react';
 import { useSpellStore } from '@/store/useSpellStore';
-import { CASTER_TYPE, describeLevelUp, getLevelInfo, getSlotsForClass, PROFICIENCY_BONUS, type Ruleset } from '@/data/classProgression';
+import { CASTER_TYPE, describeLevelUp, getLevelInfo, getSlotsForClass, PROFICIENCY_BONUS } from '@/data/classProgression';
 import { Sparkles } from 'lucide-react';
 
 const inputClass = 'rounded-lg border border-neutral-700 bg-neutral-900 px-3 py-2 text-sm text-neutral-200 focus:outline-2 focus:outline-amber-400';
 
 export default function LevelUpGuide() {
-    const { profiles, activeProfileId, setCharacterClass, setRuleset } = useSpellStore();
+    const { profiles, activeProfileId, setCharacterClass } = useSpellStore();
     const [preview, setPreview] = useState<number | null>(null);
     const [expanded, setExpanded] = useState(false);
     const profile = profiles[activeProfileId];
@@ -19,17 +19,11 @@ export default function LevelUpGuide() {
     const target = level < 20 ? (preview && preview > level && preview <= 20 ? preview : level + 1) : null;
     const info = getLevelInfo(className, level, ruleset);
     const slots = getSlotsForClass(className, level, ruleset);
-    const source = ruleset === '2014' ? 'https://www.dndbeyond.com/sources/dnd/basic-rules-2014/classes' : 'https://www.dndbeyond.com/sources/dnd/br-2024/character-classes';
 
     return (
         <section className="mb-8 rounded-xl border border-neutral-700/50 bg-neutral-800/80 p-5 shadow-lg" aria-labelledby="level-up-title">
             <div className="mb-4 flex items-center gap-2"><Sparkles className="h-5 w-5 text-amber-500" /><h2 id="level-up-title" className="font-serif text-xl font-bold text-amber-500">Level Up Guide</h2></div>
             <div className="mb-4 flex flex-wrap gap-4">
-                <label className="flex flex-col gap-1 text-xs font-semibold text-neutral-400">Rules edition
-                    <select className={inputClass} value={ruleset} onChange={e => { setRuleset(e.target.value as Ruleset); setPreview(null); }}>
-                        <option value="2014">2014 rules</option><option value="2024">2024 rules</option>
-                    </select>
-                </label>
                 <label className="flex flex-col gap-1 text-xs font-semibold text-neutral-400">Character class
                     <select className={inputClass} value={className} onChange={e => { setCharacterClass(e.target.value); setPreview(null); }}>
                         <option value="">Select a class</option>
@@ -37,7 +31,6 @@ export default function LevelUpGuide() {
                     </select>
                 </label>
             </div>
-            <p className="mb-4 text-xs leading-relaxed text-neutral-400">For single-class characters. Subclasses, feats, optional rules, ability scores and other features can change these totals. Check your character sheet and the <a className="text-amber-400 underline" href={source} target="_blank" rel="noopener noreferrer">official {ruleset} class rules</a>. This selection changes the guide and slot tracker; it does not change spell descriptions or glossary rules.</p>
             {!info ? <p className="text-sm text-neutral-400">Choose a spellcasting class to see its progression and spell slots. Use the level selector in Spell Slots to set your current level.</p> : <>
                 <div className="mb-4 rounded-lg border border-neutral-700/50 bg-neutral-900/60 p-4">
                     <h3 className="mb-2 text-sm font-semibold text-amber-400">{className} · Level {level}</h3>

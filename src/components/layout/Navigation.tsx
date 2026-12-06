@@ -12,11 +12,11 @@ export default function Navigation() {
         { href: '/', label: 'Library', icon: BookOpen },
         { href: '/session', label: 'Session', icon: Scroll },
         { href: '/add', label: 'Add', icon: PlusCircle },
-        { href: '/export', label: 'Export', icon: Settings },
+        { href: '/export', label: 'Settings', icon: Settings },
     ];
 
     return (
-        <nav className="fixed bottom-0 left-0 right-0 bg-neutral-900 border-t border-neutral-800 z-50 text-neutral-400">
+        <nav className="fixed bottom-0 left-0 right-0 bg-neutral-900 border-t border-neutral-800 z-50 text-neutral-400 pb-[env(safe-area-inset-bottom)] print:hidden">
             <div className="max-w-md mx-auto flex justify-between items-center px-6 py-3">
                 {links.map((link) => {
                     const Icon = link.icon;

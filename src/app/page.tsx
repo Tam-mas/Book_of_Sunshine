@@ -8,6 +8,7 @@ import spellsDataRaw from 'public/spells.json';
 import { useSpellStore, Spell, normalizeSpell } from '@/store/useSpellStore';
 import { Lacquer } from 'next/font/google';
 import subtags from '@/data/subtags.json';
+import { spellForEdition } from '@/data/editionSpells';
 
 const lacquer = Lacquer({
   weight: '400',
@@ -37,7 +38,8 @@ export default function Home() {
 
   const allSpells = useMemo(() => {
     // Combine base spells with user's custom spells
-    const baseSpells = (spellsDataRaw as any).allSpells.map(normalizeSpell);
+    const ruleset = isClient ? profiles[activeProfileId]?.ruleset || '2014' : '2014';
+    const baseSpells = (spellsDataRaw as any).allSpells.map(normalizeSpell).map((spell: Spell) => spellForEdition(spell, ruleset));
     const customSpells = isClient && profiles[activeProfileId] ? profiles[activeProfileId].customSpells : [];
     return [...baseSpells, ...customSpells];
   }, [profiles, activeProfileId, isClient]);

@@ -5,9 +5,10 @@ import { Download, Upload, Printer } from 'lucide-react';
 import { useRef, useState, useEffect, useMemo } from 'react';
 import spellsDataRaw from 'public/spells.json';
 import SpellCard from '@/components/spells/SpellCard';
+import { spellForEdition } from '@/data/editionSpells';
 
 export default function ExportPage() {
-    const { profiles, activeProfileId, importData, _migrateLegacyData, showGlossary, setShowGlossary } = useSpellStore();
+    const { profiles, activeProfileId, importData, _migrateLegacyData, showGlossary, setShowGlossary, setRuleset } = useSpellStore();
     const fileInputRef = useRef<HTMLInputElement>(null);
     const [isClient, setIsClient] = useState(false);
 
@@ -54,7 +55,7 @@ export default function ExportPage() {
         const profile = profiles[activeProfileId];
         if (!profile) return [];
 
-        const baseSpells = (spellsDataRaw as any).allSpells.map(normalizeSpell);
+        const baseSpells = (spellsDataRaw as any).allSpells.map(normalizeSpell).map((spell: Spell) => spellForEdition(spell, profile.ruleset || '2014'));
         const allSpells = [...baseSpells, ...profile.customSpells];
         return allSpells.filter(s => profile.starredSpells.includes(s.id));
     }, [profiles, activeProfileId, isClient]);
@@ -62,12 +63,19 @@ export default function ExportPage() {
     return (
         <main className="min-h-screen pb-10">
             <div className="mb-6 print:hidden">
-                <h1 className="text-3xl font-extrabold text-amber-500 font-serif tracking-tight">Grimoire Management</h1>
+                <h1 className="text-3xl font-extrabold text-amber-500 font-serif tracking-tight">Settings</h1>
                 <p className="text-neutral-400 mt-1">Export, Import, and Print your spellbook</p>
             </div>
 
             <div className="bg-neutral-800/80 p-6 rounded-xl border border-neutral-700/50 shadow-lg text-left mb-8 print:hidden">
                 <h2 className="text-xl font-bold text-neutral-200 mb-2 font-serif">Preferences</h2>
+                {isClient && profiles[activeProfileId] && <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-700 pb-4 mb-4">
+                    <label htmlFor="rules-edition" className="text-neutral-300 font-medium">Rules edition <span className="text-sm text-neutral-500">({profiles[activeProfileId].name})</span></label>
+                    <select id="rules-edition" className="rounded-lg border border-neutral-700 bg-neutral-900 px-3 py-2 text-sm text-neutral-200 focus:outline-2 focus:outline-amber-400" value={profiles[activeProfileId].ruleset || '2014'} onChange={e => setRuleset(e.target.value as '2014' | '2024')}>
+                        <option value="2014">2014 rules</option>
+                        <option value="2024">2024 rules</option>
+                    </select>
+                </div>}
                 <div className="flex items-center justify-between">
                     <div>
                         <p className="text-neutral-300 font-medium">Smart Glossary Links</p>
@@ -152,6 +160,9 @@ export default function ExportPage() {
             </div>
 
             <div className="mt-12 text-center text-xs text-neutral-500 max-w-2xl mx-auto print:hidden px-4 border-t border-neutral-800 pt-8">
+                <p>
+                    This work includes material from the System Reference Document 5.1 (&ldquo;SRD 5.1&rdquo;) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd" className="underline hover:text-amber-500 transition-colors" target="_blank" rel="noopener noreferrer">https://www.dndbeyond.com/srd</a>, licensed under the <a href="https://creativecommons.org/licenses/by/4.0/legalcode" className="underline hover:text-amber-500 transition-colors" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International License</a>. Spell and condition data adapted from <a href="https://github.com/5e-bits/5e-database" className="underline hover:text-amber-500 transition-colors" target="_blank" rel="noopener noreferrer">5e-bits/5e-database</a>.
+                </p>
                 <p>
                     This work includes material from the System Reference Document 5.2 (&ldquo;SRD 5.2&rdquo;) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd" className="underline hover:text-amber-500 transition-colors" target="_blank" rel="noopener noreferrer">https://www.dndbeyond.com/srd</a>.
                 </p>
